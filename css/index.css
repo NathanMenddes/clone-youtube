@@ -1,7 +1,8 @@
 header {
     display: flex;
+    align-items: center;
     justify-content: space-between;
-    margin: 1rem 2rem ;
+    margin: 0.5rem 2rem ;
 
     & .barra-de-busca {
         & input {
@@ -17,5 +18,94 @@ header {
         }
     }
 
-    &
+    & .user {
+        display: flex;
+        align-items: center;
+        gap:  1rem;
+        font-size: 1.2rem;
+    }
+}
+
+.principal {
+    display: flex;
+    gap: 2rem;
+    padding: 2rem;
+
+    .principal .right {
+        flex: 3;
+        padding: 1rem;
+    }
+
+    .principal .left {
+        flex: 1;
+        padding: 1rem;
+    }
+
+    & .right {
+        display: flex;
+        flex-direction: column;
+
+        & h1 {
+            font-size: 1.25rem;
+        }
+
+        & .interacao {
+            display: flex;
+
+            & .channel{
+                display: flex;
+            }
+        }
+    }
+
+    & .left {
+        display: flex;
+        flex-direction:column;
+        gap: 2rem;
+
+        & h1 {
+            font-size: 0.875rem;
+        }
+        & p {
+            font-size: 0.75rem;
+        }
+
+
+    }
+
+    & .video-1 {
+        display:flex;
+        gap: 1rem;
+
+    }
+    
+    & .video-2 {
+        display:flex;
+        gap: 1rem;
+
+    }
+    
+    & .video-3 {
+        display:flex;
+        gap: 1rem;
+
+    }    
+    & .video-4 {
+        display:flex;
+        gap: 1rem;
+
+    }   
+    
+    & .video-5 {
+        display:flex;
+        gap: 1rem;
+
+    }    
+    
+    & .video-6 {
+        display:flex;
+        gap: 1rem;
+
+    }
+
 }
